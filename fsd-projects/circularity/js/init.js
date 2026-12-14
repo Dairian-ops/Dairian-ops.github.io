@@ -66,7 +66,7 @@ var init = function (window) {
 
             // TODO 8 / TODO 9 : Iterate over the array
             for ( var i = 0; i < circles.length; i++){
-                circles[i] += 1
+                circles[i] += 1;
                  physikz.updatePosition(circles[2])
                  game.checkCirclePosition(circles[2])
             }
