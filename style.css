@@ -3,8 +3,8 @@
 }
 
 body {
-  background: #f0f0f0;
-  color: #222;
+  background: #341539;
+  color: #ab1cbb;
   font-family:  Arial, sans-serif;
   margin: 0;
 }
@@ -12,47 +12,46 @@ body {
 #all-contents {
   max-width: 800px;
   margin: auto;
-  background: #fff;
+  background: #000000;
   padding: 20px;
 }
 main {
-  display: flex;
-  margin-top: 20px;
-  background: #e8e8e8;
-  padding: 10px;
-}
-.sidebar {
-  width: 200px;
-  background: #d0d0d0;
-  padding: 10px;
-  margin-right: 20px;
-}
-.content{
-  flex: 1;
-  background: #f8f8f8;
-  padding: 15px;
-}
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) minmax(420px, 1.6fr);
+    align-items: center;
+    min-height: calc(100vh - 160px);
+    gap: clamp(32px, 5vw, 80px);
+  }
+  .sidebar{
+    width: 100%;
+  }
+  .content{
+    display: flex;
+    flex-direction: cloumn;
+    align-items: flex-start;
+    gap: 12px;
+  }
 h2{
   margin: 0 0 8px 0;
   font-size: 2rem;
-  color: #111;
+  color: #941ccc;
 }
 .content p {
   margin: 0;
   font-size: 1rem;
-  color: #555;
+  color: #7d189b;
 }
 #interests {
   margin-top: 20px;
-  border: 2px solid #bbb;
+  border: 2px solid #a507c5;
   padding: 12px;
-  background: #f0f0f0;
+  background: #bd12db;
 }
 
 #intersts h3 {
   margin: 0 0 10px 0;
   font-size: 1,1rem;
-  color: #333;
+  color: #9212e7;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
@@ -64,8 +63,8 @@ h2{
 #interests li {
   padding: 6px 10px;
   margin-bottom: 4px;
-  background: #ddd;
-  color: #444;
+  background: #ba0f7b;
+  color: #aa00ff;
 }
 .sidebar-img{
   width: 100%;
@@ -100,7 +99,7 @@ nav h1 {
   padding: 0;
 }
 .nav-li a {
-color: #bc10c5;
+color: #000000;
 text-decoration: none;
 font-size: 0.85rem;
 font-weight: 500;
@@ -112,11 +111,11 @@ color 0.25s ease;
 }
 .nav-li a:hover {
   background: #000;
-  color: #bf0fe6;
+  color: #900fe6;
 }
 /* Portfolio styles */
 .content h1 {
-  color: black;
+  color: rgb(203, 15, 255);
 }
 
 #portfolio {
@@ -140,11 +139,12 @@ gap: 8px;
   justify-content: space-between;
   align-items: center;
   text-decoration: none;
-  color: #444;
+  color: #000000;
   padding: 16px 20px;
   font-size: 1.1rem;
   font-weight: 500;
-  background: #fff;
+  background: #941ccc; 
+   color: #000000;
   border: 1px solid #e0e0e0;
   border-radius: 12px;
   transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
@@ -152,7 +152,7 @@ gap: 8px;
 
 #portfolio a:hover {
   background: #000;
-  color: #fff;
+  color: #cb1adb;
   transform: translateX(4px);
 }
 
